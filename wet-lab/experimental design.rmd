@@ -6,28 +6,48 @@ date : "03-11-2026"
 
 # **Chromatin immunoprecipitation**
 
-Proteins constantly interact with DNA from its packaging into nucleosome to interactions that alter their accessibility. Identification of the precise interaction site of these DNA binding proteins reveals a lot about its potential downstream target genes and potential biological pathways.
+Chromatin is the dynamicallly present form of genetic material whose accessibility and interactions goven the cellular activity. Chromatin interacts with multitude of proteins, from its packaging into nucleosome to genetic response to molecular cues. Identification of this precise protein interaction regions of the DNA can reveal a lot about the interacctions and its downstream target genes with potential biological pathways. Chromatin interacts with various proteins like histones, transcription factors, and other proteins which regulates the gene expression at genetic, epigenetic and at transcriptomic levels, fine tuning cellular responses.
 
-While most studies investigating proteins and DNA alone fails to preserve the DNA-protein interactions can be quite transient (like spatially expressed transcription factors) or stable (like histone proteins). 
-In Chromatin immunoprecipitation (ChIP), the major objective is to preserve this interaction and immunoprecipitate out the DNA-protein complex for further analysis. 
-While studying histone bound genomic sites are relatively easier due to the stable interaction of histones, analysing transcription factor bound sites require crosslinking the interaction prior to precipitating the DNA-protein complex.
+While most techniques investigating proteins and DNA standalone fails to preserve the DNA-protein interactions, which can be quite transient (like spatially expressed transcription factors) or stable (like histone proteins). In Chromatin immunoprecipitation (ChIP), the major objective is to preserve this interaction and immunoprecipitate out the DNA-protein complex for further analysis. While studying histone bound genomic sites are relatively easier due to the stable interaction of histones, whereas analysing transcription factor bound sites require crosslinking the interaction prior to precipitating the DNA-protein complex.
+
+<IMAGE>
+
+# **DNA binding proteins**
+
+DNA-binding proteins recognize and bind to specific sites in the DNA and regulate  replication, gene expression (transcription) and chromatin packaging. Most DNA binding proteins have their specific DNA binding domains (DBDs) 
+
+
 
 # **ChIP Worflow**
 
+ChIP involves crosslinking the proteins interacting with the DNA and immunoprecipitating them using antibody. Crosslinked samples are fragmented (using sonication or enzymatic methods), pulled down and DNA extracted from the biological samples (cells or tissues), for downstream analysis (NGS or qPCR or microarray). 
+
+<IMAGE>
 
 
 # **Native ChIP vs. xChIP**
 
-# **ChIP - in many forms**
+The interaction of histone proteins with DNA is studied by native ChIP. As DNA-histone interactions are quite stable, native ChIP eliminated the need of the crosslinking step.
 
+xChIP aka crosslinking ChIP is the chromatin immunoprecipitation method used to study the transiently interacting proteins with DNA, by crosslinking the complex prior to the fragmentation and analysis of protein bound sequences.
+
+<IMAGE>
 
 # **Options after ChIP**
 
 ## **ChIP-qPCR**
 
+
+
 ## **ChIP-seq**
+
+
 
 ## **ChIP-on-ChIP**
 
 
-# **Making experimental choice**
+# **ChIP - in many forms**
+
+
+
+# **Making an experimental choice**
