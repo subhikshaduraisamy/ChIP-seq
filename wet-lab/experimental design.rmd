@@ -6,13 +6,14 @@ date : "03-11-2026"
 
 # **Chromatin immunoprecipitation**
 
-Proteins constantly interact with DNA from its packing into nucleosome to interactions that alter their accessibility. Identification of the precise interaction site of these DNA interacting proteins reveals a lot about its potential downstream target genes and potential biological pathways.
+Proteins constantly interact with DNA from its packaging into nucleosome to interactions that alter their accessibility. Identification of the precise interaction site of these DNA binding proteins reveals a lot about its potential downstream target genes and potential biological pathways.
 
-While most studies investigating proteins and DNA alone doesn't retain the other and the DNA-protein interactions can be quite transient (like spatially expressed transcription factors) or stable (like histone proteins). 
-In Chromatin immunoprecipitation (ChIP), the major objective is to lock-in this interaction and precipitate out the DNA-protein complex for further analysis. 
+While most studies investigating proteins and DNA alone fails to preserve the DNA-protein interactions can be quite transient (like spatially expressed transcription factors) or stable (like histone proteins). 
+In Chromatin immunoprecipitation (ChIP), the major objective is to preserve this interaction and immunoprecipitate out the DNA-protein complex for further analysis. 
 While studying histone bound genomic sites are relatively easier due to the stable interaction of histones, analysing transcription factor bound sites require crosslinking the interaction prior to precipitating the DNA-protein complex.
 
 # **ChIP Worflow**
+
 
 
 # **Native ChIP vs. xChIP**
